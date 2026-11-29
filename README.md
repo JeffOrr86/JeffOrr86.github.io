@@ -1,4 +1,4 @@
-# Roland Orr: CS 499 Computer Science Capstone ePortfolio
+# Jeff Orr: CS 499 Computer Science Capstone ePortfolio
 
 Welcome to my Computer Science Capstone ePortfolio. This site showcases my code review and technical enhancements across software engineering, algorithms and data structures, and databases.
 
