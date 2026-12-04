@@ -18,6 +18,18 @@ This enhancement strengthened the application's maintainability and security pos
 
 [View the Enhanced Travlr Getaways Repository](https://github.com/JeffOrr86/travlr-capstone)
 
+## Enhancement Two: Algorithms and Data Structures
+
+For my Algorithms and Data Structures enhancement, I upgraded the Warehouse Inventory Android application that I originally built in CS 360 Mobile Architecture and Programming. The original app stored inventory records in a local SQLite database and displayed them in a basic list, which meant finding specific items or spotting low-stock products required scrolling or scanning through the entire list.
+
+To improve how the app organizes and retrieves inventory data, I implemented custom data structures and algorithms in Java and wired them directly into the Android interface. I built `StockPriorityQueue.java`, a custom Min Heap priority queue backed by a `HashMap` index to prioritize items with the lowest stock quantities so warehouse staff can immediately see what needs restocking first. I also created `InventorySearchSort.java`, which implements Quicksort to sort inventory by SKU or aisle and Binary Search to locate matching items once the data is sorted. I integrated both components into `InventoryActivity.java` and updated the layout so users can switch between sorted views, low-stock priority ordering, and fast item lookups right inside the app.
+
+This enhancement gave me hands-on practice choosing the right data structures for specific tasks and balancing their trade-offs, such as the cost of maintaining sorted order or heap structure versus faster lookups and priority retrieval. It also reinforced how core computer science fundamentals translate directly into a smoother, more responsive mobile user experience.
+
+[View the Enhanced Warehouse Inventory Android Repository](https://github.com/JeffOrr86/warehouse-inventory-capstone)
+
 ## Capstone Repositories
 
 - [Travlr Getaways MEAN Stack Application (CS 465)](https://github.com/JeffOrr86/travlr-capstone)
+- [Warehouse Inventory Android Application (CS 360)](https://github.com/JeffOrr86/warehouse-inventory-capstone)
+
