@@ -6,7 +6,7 @@ Welcome to my Computer Science Capstone ePortfolio. This site showcases my code 
 
 In this video, I walk through my existing artifacts, the Travlr MEAN stack web application (CS 465) and the Warehouse Inventory Android application (CS 360), identify areas for improvement, and outline my planned capstone enhancements.
 
-[Watch My CS 499 Code Review Video](https://youtu.be/7Usqow1_24k)
+[Watch My CS 499 Code Review Video](https://youtu.be/ji4AJUfLA9w)
 
 ## Enhancement One: Software Design and Engineering
 
