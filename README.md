@@ -1,6 +1,6 @@
 # Jeff Orr: CS 499 Computer Science Capstone ePortfolio
 
-Welcome to my Computer Science Capstone ePortfolio. This site showcases my code review and technical enhancements across software engineering, algorithms and data structures, and databases.
+Welcome to my Computer Science Capstone ePortfolio. This site showcases my professional self-assessment, code review, and technical enhancements across software engineering, algorithms and data structures, and databases.
 
 ## Professional Self-Assessment
 
@@ -28,7 +28,8 @@ To address this architectural and security gap, I designed and implemented Role-
 
 This enhancement strengthened the application's maintainability and security posture by applying the principle of least privilege across both the client and server layers. Working through the full-stack authorization flow also reinforced the importance of keeping UI controls and backend route protection strictly aligned so restricted actions cannot be bypassed through direct API calls.
 
-[View the Enhanced Travlr Getaways Repository](https://github.com/JeffOrr86/travlr-capstone)
+- [View Original CS 465 Travlr Code](https://github.com/JeffOrr86/cs499-original-artifacts/tree/main/Orr_CS465_FinalProject_travlr)
+- [View Enhanced Travlr Getaways Repository](https://github.com/JeffOrr86/travlr-capstone)
 
 ## Enhancement Two: Algorithms and Data Structures
 
@@ -38,7 +39,8 @@ To improve how the app organizes and retrieves inventory data, I implemented cus
 
 This enhancement gave me hands-on practice choosing the right data structures for specific tasks and balancing their trade-offs, such as the cost of maintaining sorted order or heap structure versus faster lookups and priority retrieval. It also reinforced how core computer science fundamentals translate directly into a smoother, more responsive mobile user experience.
 
-[View the Enhanced Warehouse Inventory Android Repository](https://github.com/JeffOrr86/warehouse-inventory-capstone)
+- [View Original CS 360 Warehouse Inventory Code](https://github.com/JeffOrr86/cs499-original-artifacts/tree/main/WarehouseInventoryApp)
+- [View Enhanced Warehouse Inventory Android Repository](https://github.com/JeffOrr86/warehouse-inventory-capstone)
 
 ## Enhancement Three: Databases
 
@@ -60,4 +62,3 @@ This enhancement strengthened my skills in NoSQL data modeling, indexing, and se
 ### Original Artifacts (Before Enhancements)
 - [Original CS 465 Travlr Getaways Code](https://github.com/JeffOrr86/cs499-original-artifacts/tree/main/Orr_CS465_FinalProject_travlr)
 - [Original CS 360 Warehouse Inventory Android Code](https://github.com/JeffOrr86/cs499-original-artifacts/tree/main/WarehouseInventoryApp)
-
